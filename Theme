@@ -1,0 +1,10 @@
+namespace ClotchingStoreApp;
+
+public static class Theme
+{
+    public static Color PrimaryColor = Color.FromArgb(52, 152, 219);   // голубой
+    public static Color SecondaryColor = Color.FromArgb(46, 204, 113); // зелёный
+    public static Color BackgroundColor = Color.FromArgb(240, 242, 245);
+    public static Color TextColor = Color.FromArgb(44, 62, 80);
+    public static Color DangerColor = Color.FromArgb(231, 76, 60);
+}
